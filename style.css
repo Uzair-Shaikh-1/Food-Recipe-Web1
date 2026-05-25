@@ -64,9 +64,9 @@ form button[type="submit"]:hover,
     text-align: center;
     margin-top: 20px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     grid-gap: 40px;
-    width: 80%;
+    width: 92%;
     margin: 10px auto;
     padding: 20px;
     place-items: center;
@@ -202,6 +202,12 @@ body::-webkit-scrollbar-track {
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+@media screen and (max-width:800px) {
+    .recipe-container {
+        width: 100%;
+    }
 }
 
 @media screen and (max-width:600px) {
